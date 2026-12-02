@@ -23,7 +23,7 @@ OCR로 자동 파싱해 MySQL에 적재하고, 통계적 가설검증과 회귀�
 
 ```
 영수증 촬영 → Google Drive → Claude MCP(Drive) OCR → MySQL 적재 → Python 분석 → Tableau 전달
-수기 (외부)데이터 → Python(coldab) 데이터 변환 스크립트 → Google Drive 보관  → MySQL 적재 → Python 분석 
+수기 (외부)데이터 → Python(coldab) 데이터 변환 스크립트 → Google Drive 보관  → MySQL 적재 → Python 분석 → Tableau 전달
 ```
 
 - **수집**: 배달 영수증을 촬영해 Google Drive에 업로드하면 OCR로 메뉴·수량·시간을 자동 파싱
